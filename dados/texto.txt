@@ -1,0 +1,2 @@
+Olá mundo. Bem vindo ao Assistente Virtual.
+Estamos na trilha de automação com o Python.
